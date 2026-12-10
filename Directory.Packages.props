@@ -7,8 +7,8 @@
     <PackageVersion Include="EntityFramework" Version="6.5.2" />
     <PackageVersion Include="LiveCharts" Version="0.9.7" />
     <PackageVersion Include="LiveCharts.Wpf" Version="0.9.7" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="11.0.1" />
     <PackageVersion Include="NAudio" Version="3.3.0" />
   </ItemGroup>
 </Project>
